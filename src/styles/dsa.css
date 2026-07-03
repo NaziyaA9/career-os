@@ -1,0 +1,64 @@
+.dsa-page{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.stat-box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.dsa-form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.dsa-form input,
+.dsa-form select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.dsa-form button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.problem-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:20px;
+}
+
+.problem-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.delete-btn{
+    margin-top:15px;
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}

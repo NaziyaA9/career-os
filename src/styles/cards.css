@@ -1,0 +1,21 @@
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card h3 {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.stat-card h1 {
+  font-size: 28px;
+  margin-top: 10px;
+}
